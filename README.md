@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://powerstormide.com)
 [![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](#license)
 [![MCU Support](https://img.shields.io/badge/MCU%20Support-12%2C000%2B-brightgreen.svg)](#key-features)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/your-username)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/powerstormide)
 
 [Website](https://powerstormide.com) | [Download](../../releases) | [Report an Issue](../../issues) | [Support](mailto:support@powerstormide.com)
 
@@ -99,7 +99,7 @@ PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU,
 
 PowerStorm IDE is independently built and maintained as a free tool for students, hobbyists, and embedded developers. If it saves you time on your projects, consider supporting its ongoing development:
 
-[![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://www.buymeacoffee.com/your-username)
+[![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://buymeacoffee.com/powerstormide)
 
 ## License
 
