@@ -53,9 +53,10 @@ If we change this policy, we will update the "Last Updated" date at the top and 
 
 # 8. Contact and Grievances
 For privacy questions, data requests, complaints, bug reports, or feedback:
-Developer: Neeraj Kumar 
-Email: support@powerstormide.com 
-Website: powerstormide.com
+
+* **Developer:** Neeraj Kumar
+* **Email:** support@powerstormide.com
+* **Website:** https://powerstormide.com
 
 
 # 9. Governing Law
