@@ -74,9 +74,9 @@ This EULA is governed by the laws of India. If you have a problem, please email 
 
 
 # 13. Contact
-Developer: Neeraj Kumar
-Email: support@powerstormide.com
-Website: powerstormide.com
+* **Developer:** Neeraj Kumar
+* **Email:** support@powerstormide.com
+* **Website:** https://powerstormide.com
 
 
 
