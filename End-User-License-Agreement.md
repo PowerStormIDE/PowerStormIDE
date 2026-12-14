@@ -16,11 +16,11 @@ This version is a beta release. It may contain bugs, may change or lose features
 # 3. Restrictions
 Except where this EULA or the law allows, you may not:
 
--Sell, rent, lease, sublicense, or distribute the Software to others
--Reverse-engineer, decompile, or disassemble the Software, or try to extract its source code
--Modify the Software or create derivative works from it
--Remove or change copyright or ownership notices
--Use the Software to break the law or to harm others
+- Sell, rent, lease, sublicense, or distribute the Software to others
+- Reverse-engineer, decompile, or disassemble the Software, or try to extract its source code
+- Modify the Software or create derivative works from it
+- Remove or change copyright or ownership notices
+- Use the Software to break the law or to harm others
 
 These restrictions apply to the PowerStorm IDE itself. They do not apply to third-party open-source components included with or downloaded by the Software, which are covered by their own licenses. Nothing in this EULA limits any rights those licenses give you. These components, their licenses, and where to get the source code of the components that require it are listed in the THIRD-PARTY-LICENSES file in the installation folder.
 
@@ -36,9 +36,9 @@ If you send me suggestions, bug reports, or feedback, I may use them to improve 
 # 6. Your Responsibility: Hardware, Firmware, and Data
 The Software can compile, flash, and debug firmware on devices. That work can overwrite memory, lock or damage a device, or cause unexpected behavior. You are responsible for:
 
--Backing up your projects and data
--Checking and testing your code and settings before flashing any device
--Using correct tools, drivers, and hardware connections
+- Backing up your projects and data
+- Checking and testing your code and settings before flashing any device
+- Using correct tools, drivers, and hardware connections
 
 Not for safety-critical use. The Software is not designed for building or running systems where failure could cause death, injury, or serious damage, such as medical devices, aircraft, vehicles, or nuclear or life-support systems. You use it for such purposes entirely at your own risk.
 
@@ -66,11 +66,11 @@ This EULA is governed by the laws of India. If you have a problem, please email 
 
 
 # 12. General Terms
--Changes: I may update this EULA for new versions of the Software. The updated EULA applies when you install or accept it for that version.
--If part is invalid: If any part of this EULA is held invalid, the rest remains in force.
--Entire agreement: This EULA, with the Privacy Policy, is the whole agreement between us about the Software.
--No waiver: If I do not enforce a right, it does not mean I give it up.
--Transfer: You may not transfer this EULA to anyone else. I may transfer it if I sell or hand over the Software.
+- Changes: I may update this EULA for new versions of the Software. The updated EULA applies when you install or accept it for that version.
+- If part is invalid: If any part of this EULA is held invalid, the rest remains in force.
+- Entire agreement: This EULA, with the Privacy Policy, is the whole agreement between us about the Software.
+- No waiver: If I do not enforce a right, it does not mean I give it up.
+- Transfer: You may not transfer this EULA to anyone else. I may transfer it if I sell or hand over the Software.
 
 
 # 13. Contact
