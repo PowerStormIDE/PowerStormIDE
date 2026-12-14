@@ -39,11 +39,11 @@ The Software is intended for users aged 18 and above. We do not knowingly collec
 
 # 6. Your Rights
 Under India's Digital Personal Data Protection Act, 2023, for any personal data we hold about you (for example, an email you sent us), you can:
-• Ask what personal data we hold about you
-• Ask us to correct it
-• Ask us to delete it
-• Withdraw any consent you gave
-• Nominate another person to exercise these rights on your behalf if you die or are unable to do so
+- Ask what personal data we hold about you
+- Ask us to correct it
+- Ask us to delete it
+- Withdraw any consent you gave
+- Nominate another person to exercise these rights on your behalf if you die or are unable to do so
 Email us at the address in Section 8. We aim to reply within 30 days and will not take longer than 90 days. If you are not satisfied with our reply, you may complain to the Data Protection Board of India.
 
 
